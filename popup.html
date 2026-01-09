@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Social Picker</title>
+
+<style>
+  body {
+    width: 300px;
+    height: 300px;
+    margin: 0;
+    padding: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(120% 120% at 50% 0%, #1b1f24 0%, #0f1216 100%);
+    color: #e6e6e6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  h1 {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    margin-bottom: 18px;
+    opacity: 0.85;
+  }
+
+  .display {
+    width: 100%;
+    height: 76px;
+    background: linear-gradient(180deg, #161a20, #0f1216);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    box-shadow:
+      inset 0 0 0 1px rgba(255,255,255,0.04),
+      0 10px 24px rgba(0,0,0,0.65);
+    margin-bottom: 22px;
+    user-select: none;
+  }
+
+  button {
+    width: 100%;
+    padding: 13px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  #start {
+    background: linear-gradient(180deg, #4caf50, #3fa145);
+    color: #fff;
+    margin-bottom: 14px; /* расстояние между кнопками */
+    box-shadow: 0 6px 18px rgba(76,175,80,0.4);
+  }
+
+  #start:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 9px 22px rgba(76,175,80,0.5);
+  }
+
+  #stop {
+    background: #1f252b;
+    color: #cfd8dc;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.06);
+  }
+
+  #stop:hover {
+    background: #252c33;
+  }
+
+  button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+
+  footer {
+    margin-top: 10px;
+    font-size: 11px;
+    opacity: 0.45;
+  }
+
+  footer a {
+    color: #9aa4ad;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+
+<body>
+  <h1>Social Picker</h1>
+
+  <div class="display" id="display">Ready</div>
+
+  <button id="start">Start</button>
+  <button id="stop" disabled>Stop</button>
+
+  <footer>
+    <a href="https://github.com/Mountok" target="_blank">made by Mountok</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

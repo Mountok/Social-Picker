@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Social Picker",
+  "version": "1.0",
+  "description": "Choose a social media platform at random",
+  "homepage_url": "https://github.com/Mountok/vcleaner",
+  "privacy_policy": "https://github.com/Mountok/vcleaner/blob/main/PRIVACY.md",
+  "icons": {
+    "128": "vcleaner.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Social Picker"
+  },
+  "permissions": ["tabs"]
+}
